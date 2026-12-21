@@ -483,3 +483,22 @@ AI scripts... that's doable? Heck, Why don't I use AI to create an AoE2-related 
 [If I do decide to follow the suggestion made above:
 1. spin off an ikyman3-slop channel. I'm not infesting my proper channel with random AI-Written surface-level commentary, even if AI 2 (same model as AI 1) thumbs-up the script.
 2. If that's going to be a series, wield the Pen Of Red Ink. A seperate series critiquing the AI-slop, as a counter-example! Get better at staying on-message, and get better at this "Smart AI Use" ]
+
+# Three-Dimensional Sailing
+
+Solar Sails!
+From my modicum of googling, it seems as if all current solar sails work are akin to simple Square-rigging IRL sails. 
+The type seen on Mediterranean warships from way back in the BCs. The kind that works under the simple "Wind goes west. Catch wind with a sail. Ship goes west" principle. 
+The sort of warships that was forced to either go in the direction the wind is blowing or use oar-power.
+
+We have more advanced sailing ships nowadays. Ships with triangle sails. Using Zig-zagging and tacking, one can move a sail-ship from where the wind is blowing to where the wind is blowing from.
+I don't know how it works. The total amount of wind caught is less. Allegedly, the Bernoulli principle is what's making the ship move.
+
+Now, SPACE! "Space wind" "solar Sails". This Is sci-fy! I have many places to go! I don't want to rely on the "Solar Wind " happening to blow in the correct direction!
+Hence, a Three-dimensional Sailing Ship. Where and how would I place these "Solar Sails" on my space-yacht?
+
+Why am I curious enough to log this down in https://github.com/ikyman/For-Later-Project-Ideas? \
+1. Earth, there's gravity, constraining my sailing activity to the surface of the water. In space, I can to move in three dimensions. An extra dimension! All mine!
+2. I Dunno, maybe I might get hired at Nasa? Ha! I joke. Remember the hit movie Doctor No? Remember how Dr No, Radiation super-scientist, joined SPECTRE because he got rejected by both the East and the West?
+   That movie was set in the 60s! The 60s! When Hiring was much less farcicle than today!
+3. 1337 Gaming. I can appreciate a good ship design. Could this Not-so-Novel propulsion spawn a new and cool-looking ship-design? Could the turning speed and speed differentials of the solar-ship be a unique and interesting game feature? Possibly. It'll be a first. That being said, in most Video-Games with water combat, a Sailing ship's mode of power doesn't constrain said ship whatsoever. Sailing ships can in any compass direction free from the quabbles of the none-existant neptune. 
