@@ -502,3 +502,33 @@ Why am I curious enough to log this down in https://github.com/ikyman/For-Later-
 2. I Dunno, maybe I might get hired at Nasa? Ha! I joke. Remember the hit movie Doctor No? Remember how Dr No, Radiation super-scientist, joined SPECTRE because he got rejected by both the East and the West?
    That movie was set in the 60s! The 60s! When Hiring was much less farcicle than today!
 3. 1337 Gaming. I can appreciate a good ship design. Could this Not-so-Novel propulsion spawn a new and cool-looking ship-design? Could the turning speed and speed differentials of the solar-ship be a unique and interesting game feature? Possibly. It'll be a first. That being said, in most Video-Games with water combat, a Sailing ship's mode of power doesn't constrain said ship whatsoever. Sailing ships can in any compass direction free from the quabbles of the none-existant neptune. 
+
+# itchio game: Fe-C Phase Diagram and Martensite.
+
+As a comment in https://github.com/ikyman/MegashooterAndOfWaterWood/issues/10 , I posted this picture:
+
+<img width="831" height="550" alt="image" src="https://github.com/user-attachments/assets/f0f351ed-5bc5-4915-b439-8d1c488330a2" />
+
+Megashooter was a platform & guns game. Makes sense that processing and structure (as well as data and experiments) are ignored. 
+
+What about a videogame that takes another aspect from Materials Science? What about Structure and Processing?
+
+Processing... There's a whole bunch of (mostly AI slop) Medieval Blacksmith Forging games out there. Why not a deep Materials Science-based Medieval Blacksmith Forging game?
+I haven't played many Medieval Blacksmith Forging games. I under the hood most of them work by having a singular "How good is the forging" variable, which goes up and down depending on how good the player's strikes and timing is. Aka, abstracting away Structure and properties under a single variable. This would work if the purpose of the Medieval Blacksmith game is to cozy up to the relaxing sounds of banging hammers.
+
+I propose differently: Under the hood, simulate the structure. That structure determines the properties. The properties, as well as the mission requirements (One-use sharp Ninja star vs multiple-use plow vs millions of cheap yet serviceable spears), determine how well a player does.
+
+Wait! I forsee you saying! There are issues incumbent with this game:
+1. This is the medieval times. There's no X-rays, no Bragg's law, nothing to tell the user anything about the underlying structure, right? False. Using the power of magic, I can manage to magic up some way to see the structure.
+2. The Fe-C phase diagram. It's complicated! There are people who devote their entire life to the Iron-Carbon phase diagram! What's worse, the Iron-Carbon phase diagram only shows end, stable-states. Even if I could programming-magic the Iron-Carbon phase diagram within my game, I still would have an incomplete picture of all the possibilities Iron (and carbon) provides!
+3. A by-product of this complexity is this game might trap players into local maximums: Situations were changing any of the (many) variables leads to worse outcomes, but the player is not yet at the best possible outcome!
+4. A black-SMITH. Every item would have to be forged. Bang Bang Bang Bang! The crystal grains are kneaded. The end product is tougher now than it was when it came out of the oven. That, and hammering the hard-yet-brittle martensite without is a tall order!
+5. How well would a shaped item work at the job? In order to keep up the facade that this is a blacksmith game, I still need banging and shaping. Once the tool/weapon is hammered and shaped, I need to judge the player's work... by running a simulation... Ding-dong diddly darn it! We're back to https://github.com/ikyman/MegashooterAndOfWaterWood/issues/10 ! This time possibly in 3-D! 
+
+To keep this game fresh and interesting, I can't have it merely be a "Learn Fe-C, skrub" game. I'd have to branch out into other metals! 
+This provides another problem:
+6. I suspect the documentation on the Gold Phase diagram is quite thin. In real life gold is prohibitively expensive. Gold is also soft, and without vampires to fight, without evil wizards, and without the various other monsters, using gold for anything besides wealth, shiny, and circuits is a non-starter. How many institutions would shell out for ingot of gold and then test gold's Strength? Why bother? Steel is stronger, lighter and cheaper than gold! 
+
+That being said... Because this is a game, I can add the "I-made-it-up-ite" to my list of potential metals. "I-made-it-up-ite"'s properties would always be correct, be axiom.
+
+TL:DR: There's a reason why most people abstract away the structure and most of the properties with a single "Sword quality" float. It's called "Enjoying life"
