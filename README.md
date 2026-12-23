@@ -531,4 +531,23 @@ This provides another problem:
 
 That being said... Because this is a game, I can add the "I-made-it-up-ite" to my list of potential metals. "I-made-it-up-ite"'s properties would always be correct, be axiom.
 
+7. Are all swords made out of metal? No! What about the Aztec Obsidian Glass sword? Could it not be possible for a Glass-cast sword to be requested in this fantasy setting? That'll mean branching out into the Mat-Sci field of non-crystalline solids! A field of which I am all but ignorant about the details! 
+
 TL:DR: There's a reason why most people abstract away the structure and most of the properties with a single "Sword quality" float. It's called "Enjoying life"
+
+# Alian Invasion!
+
+This was another Game Idea I had back in high school, one which I only now remembered thanks to the terrors of sword-smithing.
+Could the Aztec Empire have survived? In terms of raw numbers, the Spaniards were drastically out-numbered by the Aztecs*. 
+On the other hand, Espana era tener los Caballos, los Espadas ferras, los Arma y los Enfermedad.
+Spain, dispite it's technological still sometimes lost: See Noche Triste.
+
+Let us instead talk about an alien invasion: Instead of being invaded by a numerically-inferior yet technologically superior foe, a foe with horses and guns, the player is invaded by a numerically-inferior yet technologically superior foe, a foe with tripods and lazers. Remarkably simular
+
+In this game, one plays as the Aztecs, getting invaded by the Spanish. The player starts off with a large reserve of money and men.
+During the first few fights, the player receives a terrible K-D ratio. About a half of one's warriors are cut down by all the Spaniard's fancy new gizmos, while the others run away.
+Then comes the smallpox, whittling down the player's capacity yet more. Even with these setbacks, all is not lost! Some of the Spanish Equipment can be scavenged and re-engineered**. Your remaining citizens are now both less vulnerable to smallpox, better prepared for round two! If one holds on for long enough, then 
+
+Ditto for the Alian invasion. Except in the alien invasion, it's the aliens who get sick.
+
+*The Aztec Empire is a bad example. By the time of the final Cortez-Aztec showdown, Cortez had north of a hundred thousand native allies. The Aztecs were not popular with their neighbors! Human sacrifice does that! Even if the Aztecs survive through the skin of their teeth, they'd better have more skin on their teeth than the Thlaxcala!
